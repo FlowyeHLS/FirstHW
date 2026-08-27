@@ -3,7 +3,7 @@ import java.util.Scanner;
 void main()
 {
     Scanner console = new Scanner(System.in);
-   //TODO first
+   //first
 
     /*System.out.println("Type name");
     String name = console.nextLine();
@@ -12,7 +12,7 @@ void main()
     System.out.println("Name "+name);
     System.out.println("Age "+age);*/
 
-    //TODO second
+    //second
 
     /*System.out.println("Type name of tovar");
     String tovarName = console.nextLine();
@@ -36,7 +36,7 @@ void main()
     System.out.println("================================");
     System.out.println("Thank u for buy nash tovar!");*/
 
-    //TODO tretee
+    //tretee
     /*System.out.println("Lvl ur personaj");
     int personajLvl = console.nextInt();
     console.nextLine();
